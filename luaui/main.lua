@@ -69,8 +69,8 @@ function DrawScreen(vsx, vsy)
 	return widgetHandler:DrawScreen()
 end
 
-function KeyBindingsChanged()
-	Spring.Echo("KeyBindingsChanged")
+function KeyBindingsChanged(actions)
+	Spring.Echo(actions)
 end
 
 function KeyPress(key, mods, isRepeat, label, unicode, scanCode, actions)
